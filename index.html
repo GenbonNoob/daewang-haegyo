@@ -75,7 +75,7 @@ footer{max-width:1370px;margin:0 auto;padding:0 20px 30px;text-align:center;colo
           <div class="group-body"><div class="major-grid">
             <button class="major-card" data-org="maehwa"><div class="emblem"><img src="images/maehwa.png" alt="매화파 상징"></div><div class="major-info"><span class="type">MAJOR ORGANIZATION 01</span><strong>매화파</strong><small>상징 이미지 등록</small></div></button>
             <button class="major-card" data-org="hyeolseo"><div class="emblem"><img src="images/hyeolseo.png" alt="혈서파 상징"></div><div class="major-info"><span class="type">MAJOR ORGANIZATION 02</span><strong>혈서파</strong><small>상징 이미지 등록</small></div></button>
-            <button class="major-card" data-org="haesa"><div class="emblem"><img src="images/haesa.png" alt="해사파 상징" onerror="this.hidden=true;this.nextElementSibling.style.display='flex'"><div class="emblem-placeholder" style="display:none"><span class="sigil">✧</span><small>SYMBOL PENDING</small></div></div><div class="major-info"><span class="type">MAJOR ORGANIZATION 03</span><strong>해사파</strong><small>상징 이미지 추후 등록</small></div></button>
+            <button class="major-card" data-org="haesa"><div class="emblem"><img src="images/haesa.png" alt="해사파 상징" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.style.display='flex'"><div class="emblem-placeholder" style="display:none"><span class="sigil">✧</span><small>IMAGE NOT FOUND</small></div></div><div class="major-info"><span class="type">MAJOR ORGANIZATION 03</span><strong>해사파</strong><small>상징 이미지 등록</small></div></button>
           </div></div>
         </section>
         <section class="org-group searchable-group">
@@ -113,7 +113,7 @@ navButtons.forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.go)));
 document.querySelectorAll('.group-toggle').forEach(btn=>btn.addEventListener('click',()=>{const group=btn.closest('.org-group');group.classList.toggle('open');btn.setAttribute('aria-expanded',group.classList.contains('open')?'true':'false');}));
 const modal=document.getElementById('modal');
-const orgInfo={maehwa:['매화파','3대 대조직 · 첫 번째 조직\n현재 등록된 상세 설명은 없습니다.'],hyeolseo:['혈서파','3대 대조직 · 두 번째 조직\n현재 등록된 상세 설명은 없습니다.'],haesa:['해사파','3대 대조직 · 세 번째 조직\n상징 이미지와 상세 설명은 추후 등록할 예정입니다.']};
+const orgInfo={maehwa:['매화파','3대 대조직 · 첫 번째 조직\n현재 등록된 상세 설명은 없습니다.'],hyeolseo:['혈서파','3대 대조직 · 두 번째 조직\n현재 등록된 상세 설명은 없습니다.'],haesa:['해사파','3대 대조직 · 세 번째 조직\n해사파의 상징은 푸른 뱀과 물결을 형상화한 문양이다.']};
 document.querySelectorAll('[data-org]').forEach(card=>card.addEventListener('click',()=>{const info=orgInfo[card.dataset.org];document.getElementById('modal-title').textContent=info[0];document.getElementById('modal-description').textContent=info[1];modal.classList.add('show');}));
 function closeModal(){modal.classList.remove('show')}
 document.getElementById('closeModal').addEventListener('click',closeModal);
