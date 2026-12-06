@@ -131,8 +131,6 @@ font-size:15px;
 color:var(--ice)
 }
 
-/* 플레이어 바깥 배경 */
-
 .music-panel{
 position:absolute;
 top:calc(100% + 10px);
@@ -267,7 +265,7 @@ letter-spacing:1px;
 min-height:14px
 }
 
-/* 의도적으로 남긴 아래쪽 여백 */
+/* 아래쪽 여백 */
 
 .music-empty-space{
 height:22px;
@@ -1259,8 +1257,6 @@ aria-label="현재 페이지 검색">
 
 <div class="org-groups">
 
-<!-- MAJOR -->
-
 <section class="org-group open searchable-group">
 
 <button class="group-toggle" aria-expanded="true">
@@ -1332,8 +1328,6 @@ onerror="this.hidden=true;this.nextElementSibling.style.display='flex'">
 </div>
 </section>
 
-<!-- MEDIUM -->
-
 <section class="org-group searchable-group">
 
 <button class="group-toggle" aria-expanded="false">
@@ -1372,8 +1366,6 @@ onerror="this.hidden=true;this.nextElementSibling.style.display='flex'">
 
 </div>
 </section>
-
-<!-- MINOR -->
 
 <section class="org-group searchable-group">
 
@@ -1611,7 +1603,7 @@ search.addEventListener('input',filterRecords);
 
 /* YOUTUBE MUSIC PLAYER */
 
-const MUSIC_VIDEO_ID='n4Mdh3TEq_k';
+const MUSIC_VIDEO_ID='DGIQHYxB0tw';
 
 const musicToggle=document.getElementById('musicToggle');
 const musicPanel=document.getElementById('musicPanel');
@@ -1656,7 +1648,7 @@ createYoutubePlayer();
 }
 
 /* 플레이어 접기
-   중요: 여기서는 음악을 정지시키지 않는다. */
+   접어도 음악은 정지되지 않는다. */
 
 function closeMusicPanel(){
 
